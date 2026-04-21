@@ -22,6 +22,7 @@ class AppPages {
       name: Routes.PROFILE,
       page: () => ProfileView(),
       binding: ProfileBinding(),
+      transition: Transition.rightToLeft,
     ),
   ];
 }
